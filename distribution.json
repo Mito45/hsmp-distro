@@ -1,0 +1,1038 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "hsmp-1.20.1",
+      "name": "HSMP",
+      "description": "hsmp Running Minecraft 1.20.1 (Forge v47.4.28)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.20.1",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": true,
+      "autoconnect": false,
+      "modules": [
+        {
+          "id": "net.minecraftforge:lowcodelanguage:1.20.1-47.4.28",
+          "name": "Minecraft Forge (lowcodelanguage)",
+          "type": "ForgeHosted",
+          "classpath": true,
+          "artifact": {
+            "size": 7394,
+            "MD5": "47e6805885dfb295beba801e763c3435",
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/lowcodelanguage/1.20.1-47.4.28/lowcodelanguage-1.20.1-47.4.28.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.20.1-47.4.28",
+              "name": "Minecraft Forge (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 16629,
+                "MD5": "384e730fa46ecdc3552876d65094cc2b",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/versions/1.20.1-forge-47.4.28/1.20.1-forge-47.4.28.json"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlcore:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlcore)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 118908,
+                "MD5": "30df1efd5e51e01c88f71eb63caedbfb",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/fmlcore/1.20.1-47.4.28/fmlcore-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:javafmllanguage:1.20.1-47.4.28",
+              "name": "Minecraft Forge (javafmllanguage)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 16850,
+                "MD5": "e60d0defc73d4c52edec80c13766ba88",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/javafmllanguage/1.20.1-47.4.28/javafmllanguage-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:mclanguage:1.20.1-47.4.28",
+              "name": "Minecraft Forge (mclanguage)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 4994,
+                "MD5": "afa8e7c5828b003340a18bdbf1c2daf1",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/mclanguage/1.20.1-47.4.28/mclanguage-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:forge:1.20.1-47.4.28:universal",
+              "name": "Minecraft Forge (universal jar)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 2517355,
+                "MD5": "27d8f613d87e7cf84dcaad1fdfdb94dc",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-universal.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:forge:1.20.1-47.4.28:client",
+              "name": "Minecraft Forge (client jar)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 4848997,
+                "MD5": "75f4c350e4a59847e1a410b21dc35508",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-client.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:srg",
+              "name": "Minecraft Forge (client srg)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 18842082,
+                "MD5": "8bfacfba4f54cda741019756165c5ecf",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:slim",
+              "name": "Minecraft Forge (client slim)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 12592249,
+                "MD5": "28edebec7b5a007bc9961ee9bab4d764",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:extra",
+              "name": "Minecraft Forge (client extra)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 10436626,
+                "MD5": "da6bb1a2c23108392fd6c103da40867c",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "cpw.mods:securejarhandler:2.1.10",
+              "name": "Minecraft Forge (securejarhandler)",
+              "type": "Library",
+              "artifact": {
+                "size": 88749,
+                "MD5": "d9ff48d1c68388270388b803fa42611e",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9.1",
+              "name": "Minecraft Forge (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126252,
+                "MD5": "1888ad1f49038441bb2d12aa6dffe396",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9.1",
+              "name": "Minecraft Forge (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 75010,
+                "MD5": "7e0ef716c43d92d29e666f820df24e2c",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9.1",
+              "name": "Minecraft Forge (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51963,
+                "MD5": "7eb17cd0d09b03fbe473e51edfc6e4d2",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9.1",
+              "name": "Minecraft Forge (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94643,
+                "MD5": "fd4d359daf227302ab9cefd36476ca72",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9.1",
+              "name": "Minecraft Forge (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35170,
+                "MD5": "68bd4a0266ad181cfca3f1603401ca68",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:accesstransformers:8.0.4",
+              "name": "Minecraft Forge (accesstransformers)",
+              "type": "Library",
+              "artifact": {
+                "size": 77756,
+                "MD5": "f0d3533f9437ba4428eaee9f28f7ecd9",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar"
+              }
+            },
+            {
+              "id": "org.antlr:antlr4-runtime:4.9.1",
+              "name": "Minecraft Forge (antlr4-runtime)",
+              "type": "Library",
+              "artifact": {
+                "size": 337868,
+                "MD5": "0dcc4b860d5d8d2852ab94d58c56ca2d",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:eventbus:6.2.33",
+              "name": "Minecraft Forge (eventbus)",
+              "type": "Library",
+              "artifact": {
+                "size": 64014,
+                "MD5": "0b419ea48f46de30ee4e6241e4fdf9d4",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:forgespi:7.0.1",
+              "name": "Minecraft Forge (forgespi)",
+              "type": "Library",
+              "artifact": {
+                "size": 29831,
+                "MD5": "bd34d20287dc95201fe9475a8bbc2540",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:coremods:5.2.4",
+              "name": "Minecraft Forge (coremods)",
+              "type": "Library",
+              "artifact": {
+                "size": 31872,
+                "MD5": "5295505357ba9b98450c5e3121f82191",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:modlauncher:10.0.9",
+              "name": "Minecraft Forge (modlauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 130343,
+                "MD5": "07507d18d72661f8ae6a5da75bbf35be",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:unsafe:0.2.0",
+              "name": "Minecraft Forge (unsafe)",
+              "type": "Library",
+              "artifact": {
+                "size": 2834,
+                "MD5": "2d1016ebe4c1a63dd50a59d26bd12db1",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:mergetool:1.1.5:api",
+              "name": "Minecraft Forge (mergetool)",
+              "type": "Library",
+              "artifact": {
+                "size": 2572,
+                "MD5": "8df9c5bf87d004ddb884eca99bc2a4b1",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:core:3.6.4",
+              "name": "Minecraft Forge (core)",
+              "type": "Library",
+              "artifact": {
+                "size": 199834,
+                "MD5": "d83ab07267e402131fb93d899a57f5cd",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:toml:3.6.4",
+              "name": "Minecraft Forge (toml)",
+              "type": "Library",
+              "artifact": {
+                "size": 31816,
+                "MD5": "bc95d0709fff2164b01fd09fbc988be8",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar"
+              }
+            },
+            {
+              "id": "org.apache.maven:maven-artifact:3.8.5",
+              "name": "Minecraft Forge (maven-artifact)",
+              "type": "Library",
+              "artifact": {
+                "size": 58077,
+                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+              }
+            },
+            {
+              "id": "net.jodah:typetools:0.6.3",
+              "name": "Minecraft Forge (typetools)",
+              "type": "Library",
+              "artifact": {
+                "size": 18281,
+                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+              }
+            },
+            {
+              "id": "net.minecrell:terminalconsoleappender:1.2.0",
+              "name": "Minecraft Forge (terminalconsoleappender)",
+              "type": "Library",
+              "artifact": {
+                "size": 15977,
+                "MD5": "679363fa893293791e55a21f81342f87",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-reader:3.12.1",
+              "name": "Minecraft Forge (jline-reader)",
+              "type": "Library",
+              "artifact": {
+                "size": 150765,
+                "MD5": "a2e7b012cd9802f83321187409174a94",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-terminal:3.12.1",
+              "name": "Minecraft Forge (jline-terminal)",
+              "type": "Library",
+              "artifact": {
+                "size": 211712,
+                "MD5": "3c52be5ab5e3847be6e62269de924cb0",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.spongepowered:mixin:0.8.5",
+              "name": "Minecraft Forge (mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1089277,
+                "MD5": "19b3a2ae9e445a6e626fd7d1648cfcb8",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+              }
+            },
+            {
+              "id": "org.openjdk.nashorn:nashorn-core:15.4",
+              "name": "Minecraft Forge (nashorn-core)",
+              "type": "Library",
+              "artifact": {
+                "size": 2167292,
+                "MD5": "a9b3360e6a486cf62c1952c7816b7d97",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarSelector:0.3.19",
+              "name": "Minecraft Forge (JarJarSelector)",
+              "type": "Library",
+              "artifact": {
+                "size": 17374,
+                "MD5": "2bb6cbe0e6c6fbcd8f92d2e6b1ea678e",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarMetadata:0.3.19",
+              "name": "Minecraft Forge (JarJarMetadata)",
+              "type": "Library",
+              "artifact": {
+                "size": 15895,
+                "MD5": "9633546d299d4282ca68d10582be1c8f",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:bootstraplauncher:1.1.2",
+              "name": "Minecraft Forge (bootstraplauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 8284,
+                "MD5": "48f5255aa337344c467c0150d347813d",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarFileSystems:0.3.19",
+              "name": "Minecraft Forge (JarJarFileSystems)",
+              "type": "Library",
+              "artifact": {
+                "size": 32195,
+                "MD5": "c2be1a88b63eb1b58b00ab6e498cd97d",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlloader:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlloader)",
+              "type": "Library",
+              "artifact": {
+                "size": 270955,
+                "MD5": "ed8c927a9604ea95fcd80e155fa09ceb",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/fmlloader/1.20.1-47.4.28/fmlloader-1.20.1-47.4.28.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlearlydisplay)",
+              "type": "Library",
+              "artifact": {
+                "size": 170512,
+                "MD5": "eb6c9b1a51fc133d55345ed72add8a02",
+                "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/repo/lib/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.28/fmlearlydisplay-1.20.1-47.4.28.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "net.geforcemods:securitycraft:1.10.2.1@jar",
+          "name": "SecurityCraft",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4995865,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/[1.20.1]%20SecurityCraft%20v1.10.2.1.jar",
+            "MD5": "07c5b4516075755002d7af62eb4f8fdd"
+          }
+        },
+        {
+          "id": "io.wispforest.accessories.neoforge:accessories:1.0.0-beta48+1.20.1@jar",
+          "name": "Accessories",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1080048,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/accessories-neoforge-1.0.0-beta.48+1.20.1.jar",
+            "MD5": "bf30aed6a212f5dbff089ccb981bce20"
+          }
+        },
+        {
+          "id": "appeng.core:ae2:15.4.12@jar",
+          "name": "Applied Energistics 2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8501298,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/appliedenergistics2-forge-15.4.12.jar",
+            "MD5": "5883aefc479c0a8e5fd5530ba782c24a"
+          }
+        },
+        {
+          "id": "dev.architectury:architectury:9.2.14@jar",
+          "name": "Architectury",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 580602,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/architectury-9.2.14-forge.jar",
+            "MD5": "76b40d407b6bf0257dd1dab6d3d395d5"
+          }
+        },
+        {
+          "id": "artifacts:artifacts:9.5.19@jar",
+          "name": "Artifacts",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 850974,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/artifacts-forge-9.5.19.jar",
+            "MD5": "54a59ba2d659e97aaff43264dd63e9c3"
+          }
+        },
+        {
+          "id": "earth.terrarium:athena:3.1.2@jar",
+          "name": "Athena",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 91808,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/athena-forge-1.20.1-3.1.2.jar",
+            "MD5": "2086e326e8f0ff2f8d7d05c66c291484"
+          }
+        },
+        {
+          "id": "net.blay09.mods:balm:7.3.44@jar",
+          "name": "Balm",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 561741,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/balm-forge-1.20.1-7.3.44.jar",
+            "MD5": "1f438ba183dbe403336c8bef9445ce31"
+          }
+        },
+        {
+          "id": "net.mcreator.borninchaosv:born_in_chaos_v1:1.7.5@jar",
+          "name": "Born in Chaos ",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 11839865,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+            "MD5": "3d89cd8da1d470208e0e5456727ac242"
+          }
+        },
+        {
+          "id": "vazkii.botania:botania:1.20.1-456-FORGE@jar",
+          "name": "Botania",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 12226445,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/Botania-1.20.1-456-FORGE.jar",
+            "MD5": "d220ce67db728fe237bda7cf778839c0"
+          }
+        },
+        {
+          "id": "de.maxhenkel:camera:1.20.1-1.0.20@jar",
+          "name": "Camera Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 299726,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/camera-forge-1.20.1-1.0.20.jar",
+            "MD5": "7f707898d1ed0753a5a5043cbdf806a8"
+          }
+        },
+        {
+          "id": "tschipp.carryon:carryon:2.1.2.7@jar",
+          "name": "Carry On",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 439457,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/carryon-forge-1.20.1-2.1.2.7.jar",
+            "MD5": "8956b37c2ae11cc5522c8404a262c6b7"
+          }
+        },
+        {
+          "id": "earth.terrarium:chipped:3.0.7@jar",
+          "name": "Chipped",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15060263,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/chipped-forge-1.20.1-3.0.7.jar",
+            "MD5": "c6c76e78805b357757bf47b04c7286e7"
+          }
+        },
+        {
+          "id": "me.shedaniel.clothconfig:cloth_config:11.1.136@jar",
+          "name": "Cloth Config v10 API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1181413,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/cloth-config-11.1.136-forge.jar",
+            "MD5": "ca5de5acbcb4a30c010aa6953bd7ef53"
+          }
+        },
+        {
+          "id": "com.blamejared:clumps:12.0.0.4@jar",
+          "name": "Clumps",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 20299,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/Clumps-forge-1.20.1-12.0.0.4.jar",
+            "MD5": "c9efc71827df6ab51e8dd0e40c3d4975"
+          }
+        },
+        {
+          "id": "net.combatroll:combatroll:1.3.3+1.20.1@jar",
+          "name": "Combat Roll",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 217962,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/combatroll-forge-1.3.3+1.20.1.jar",
+            "MD5": "ad3316d461ca579585df7507ac789d85"
+          }
+        },
+        {
+          "id": "de.maxhenkel:corpse:1.20.1-1.0.23@jar",
+          "name": "Corpse",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 245644,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/corpse-forge-1.20.1-1.0.23.jar",
+            "MD5": "a486f676f5e47e5846e31cb66cb5c16d"
+          }
+        },
+        {
+          "id": "com.simibubi:create:6.0.8@jar",
+          "name": "Create",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19170905,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/create-1.20.1-6.0.8.jar",
+            "MD5": "6ebc5c57638c1678359eac65b924c310"
+          }
+        },
+        {
+          "id": "com.mrh0:createaddition:1.20.1-1.3.3@jar",
+          "name": "Create Crafts & Additions",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1577313,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/createaddition-1.20.1-1.3.3.jar",
+            "MD5": "1c0d2275ead3e4756d77ac5a86f135ab"
+          }
+        },
+        {
+          "id": "com.github.talrey:createdeco:2.0.3-1.20.1-forge@jar",
+          "name": "Create Deco",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3509013,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/createdeco-2.0.3-1.20.1-forge.jar",
+            "MD5": "3e0976b862fd087493c7356f623f5cd7"
+          }
+        },
+        {
+          "id": "team.creative:creativecore:2.12.42@jar",
+          "name": "CreativeCore",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1144767,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+            "MD5": "d710da2fa2ca49cc560a444de501b5e2"
+          }
+        },
+        {
+          "id": "top.theillusivec4:curios:5.14.1+1.20.1@jar",
+          "name": "Curios API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 398066,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/curios-forge-5.14.1+1.20.1.jar",
+            "MD5": "2fdcc97cbc66c4b2492b407c792e7159"
+          }
+        },
+        {
+          "id": "com.tom:cpm:0.6.27a@jar",
+          "name": "Customizable Player Models",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2805930,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/CustomPlayerModels-1.20-0.6.27a.jar",
+            "MD5": "171d6394ee6c2ff1c9546fc1a83a20aa"
+          }
+        },
+        {
+          "id": "net.mehvahdjukaar:dummmmmmy:1.20-2.0.11@jar",
+          "name": "MmmMmmMmmMmm",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 839685,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/dummmmmmy-1.20-2.0.12-forge.jar",
+            "MD5": "cce8b85852b9a3fff8570a19ec3d9e90"
+          }
+        },
+        {
+          "id": "net.aurelj:dungeons_arise:2.1.58-1.20.x@jar",
+          "name": "When Dungeons Arise",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8762342,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/DungeonsArise-1.20.x-2.1.58-release.jar",
+            "MD5": "6ac48d0cf2ce763824f96f6d26963219"
+          }
+        },
+        {
+          "id": "xyz.vsngamer:elevatorid:1.20.1-1.9.1-forge@jar",
+          "name": "Elevator Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 187868,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/elevatorid-1.20.1-1.9.1-forge.jar",
+            "MD5": "b4784b8ae695f179d0aefaaa82018968"
+          }
+        },
+        {
+          "id": "me.jellysquid.mods.sodium.client:embeddium:0.3.31+mc1.20.1@jar",
+          "name": "Embeddium",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1320675,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/embeddium-0.3.31+mc1.20.1.jar",
+            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7"
+          }
+        },
+        {
+          "id": "com.mrcrayfish:framework:0.8.0@jar",
+          "name": "Framework",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 383868,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/framework-forge-1.20.1-0.8.0.jar",
+            "MD5": "6d9a54cd004b15028673b309243e07a2"
+          }
+        },
+        {
+          "id": "software.bernie.example:geckolib:4.8.4@jar",
+          "name": "GeckoLib 4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1038209,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/geckolib-forge-1.20.1-4.8.4.jar",
+            "MD5": "83c73bcbf5778235569025ed968dc3ec"
+          }
+        },
+        {
+          "id": "guideme:guideme:20.1.15@jar",
+          "name": "GuideME",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 9414827,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/guideme-20.1.15.jar",
+            "MD5": "0d892c2b4af52459ac6a639040374916"
+          }
+        },
+        {
+          "id": "com.aesefficio:interiors:0.6.0@jar",
+          "name": "Create: Interiors",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 489265,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/interiors-1.20.1-forge-0.6.0.jar",
+            "MD5": "ce68bdf83822db82b2e258b49ee3d074"
+          }
+        },
+        {
+          "id": "ironfurnaces:ironfurnaces:4.1.8@jar",
+          "name": "Iron Furnaces",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 612921,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/ironfurnaces-1.20.1-4.1.8.jar",
+            "MD5": "cd22a9c8cd46953b03abd44ec0b33f94"
+          }
+        },
+        {
+          "id": "io.redspace.ironslib:irons_lib:1.20.1-2.3.0@jar",
+          "name": "Iron's Lib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1144018,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/irons_lib-1.20.1-2.3.0.jar",
+            "MD5": "0a9992042465c5ad453f533e70046c1e"
+          }
+        },
+        {
+          "id": "io.redspace.ironsspellbooks:irons_spellbooks:1.20.1-3.16.3@jar",
+          "name": "Iron's Spells 'n Spellbooks",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15570397,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/irons_spellbooks-1.20.1-3.16.3.jar",
+            "MD5": "80430dfbfab4af59e45ffb9d4d601762"
+          }
+        },
+        {
+          "id": "mezz.jei:jei:15.56.0.205@jar",
+          "name": "Just Enough Items",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1778129,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/jei-1.20.1-forge-15.56.0.205.jar",
+            "MD5": "44bb8a6e9634ca96bfab19e515db3318"
+          }
+        },
+        {
+          "id": "com.github.l_ender:cataclysm:3.31@jar",
+          "name": "Cataclysm",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 73916104,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/L_Enders_Cataclysm-3.31.jar",
+            "MD5": "a296c93419f679f0da7100da6e6e35af"
+          }
+        },
+        {
+          "id": "de.cristelknight:doapi:1.2.15@jar",
+          "name": "[Let's Do] API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1440591,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/letsdo-API-forge-1.2.15-forge.jar",
+            "MD5": "82d392dd5ef6064d8988592a35b3b403"
+          }
+        },
+        {
+          "id": "net.satisfy:vinery:1.4.41@jar",
+          "name": "[Let's Do] Vinery",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2041283,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/letsdo-vinery-forge-1.4.41.jar",
+            "MD5": "bf692e0100772cfa90b9878a38c1f28a"
+          }
+        },
+        {
+          "id": "com.github.l_ender:lionfishapi:3.0@jar",
+          "name": "LionfishAPI",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 101931,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/lionfishapi-3.0.jar",
+            "MD5": "76af08dd2f58d5557d13162d855f4cc9"
+          }
+        },
+        {
+          "id": "team.lodestar:lodestone:1.20.1-1.6.4.1@jar",
+          "name": "Lodestone",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 670934,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/lodestone-1.20.1-1.6.4.1.jar",
+            "MD5": "2816fa972ca3a21e6e38783f979955be"
+          }
+        },
+        {
+          "id": "noobanidus.mods:lootr:0.7.35.94@jar",
+          "name": "Lootr",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 463485,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/lootr-forge-1.20-0.7.35.94.jar",
+            "MD5": "56dd6966de4ba641cf00ef5b9ce8d2d7"
+          }
+        },
+        {
+          "id": "com.sammy:malum:1.20.1-1.6.7@jar",
+          "name": "Malum",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 26296223,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/malum-1.20.1-1.6.7.jar",
+            "MD5": "c8377c88fd78e6d94ace7ad4c97ce7dd"
+          }
+        },
+        {
+          "id": "net.mehvahdjukaar:moonlight:1.20-2.16.39@jar",
+          "name": "Moonlight Library",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1423451,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/moonlight-1.20-2.16.39-forge.jar",
+            "MD5": "c80b924d3430e6dd61371ff5ac17f312"
+          }
+        },
+        {
+          "id": "net.mcreator.popplushies:nenus_pop_plushies:2.11.2@jar",
+          "name": "Nenu's POP Plushies",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4049345,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/nenus_pop_plushies-2.11.2-forge-1.20.1.jar",
+            "MD5": "3220a0ca8ba9df6b00eb3bf012170d7a"
+          }
+        },
+        {
+          "id": "net.irisshaders.iris:oculus:1.8.0@jar",
+          "name": "Oculus",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2851119,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/oculus-mc1.20.1-1.8.0.jar",
+            "MD5": "1dd891634ac21591b5a692471f112572"
+          }
+        },
+        {
+          "id": "tictim.paraglider:paraglider:20.1.3@jar",
+          "name": "Paraglider",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 589055,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/Paraglider-forge-20.1.3.jar",
+            "MD5": "35eba1f897eb09eaff91579d65696565"
+          }
+        },
+        {
+          "id": "vazkii.patchouli:patchouli:1.20.1-85-FORGE@jar",
+          "name": "Patchouli",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 642732,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/Patchouli-1.20.1-85-FORGE.jar",
+            "MD5": "78bd223d069fa9491e940d99a8f426b3"
+          }
+        },
+        {
+          "id": "virtuoel.pehkui:pehkui:3.8.2+1.20.1-forge@jar",
+          "name": "Pehkui",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 671605,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/Pehkui-3.8.2+1.20.1-forge.jar",
+            "MD5": "95bdd5558d34044f54aab0ce292e679b"
+          }
+        },
+        {
+          "id": "dev.kosmx.playeranim:playeranimator:1.0.2-rc1+1.20@jar",
+          "name": "Player Animator",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 181437,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+            "MD5": "46f8554181d4d240075ea4919d01fd01"
+          }
+        },
+        {
+          "id": "team.creative:playerrevive:2.0.31@jar",
+          "name": "PlayerRevive",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5298162,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+            "MD5": "e07fc42680a0163c99c21cfa9afb9816"
+          }
+        },
+        {
+          "id": "com.mrcrayfish.furniture.refurbished:refurbished_furniture:1.0.20@jar",
+          "name": "MrCrayfish's Furniture Mod: Refurbished",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6689588,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+            "MD5": "53bf35be2dc746e3fd7805a4e63a46a6"
+          }
+        },
+        {
+          "id": "com.teamresourceful:resourcefullib:2.1.29@jar",
+          "name": "Resourceful Lib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 432753,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/resourcefullib-forge-1.20.1-2.1.29.jar",
+            "MD5": "a040c6cc86f653fddf280ff3af9068f0"
+          }
+        },
+        {
+          "id": "fonnymunkey.simplehats:simplehats:0.4.0a@jar",
+          "name": "SimpleHats",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1404910,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/simplehats-forge-1.20.1-0.4.0a.jar",
+            "MD5": "91bd32f6aa1530a1277c7e2d77e0cb6d"
+          }
+        },
+        {
+          "id": "net.p3pp3rf1y:sophisticatedbackpacks:3.26.20.2248@jar",
+          "name": "Sophisticated Backpacks",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1233477,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/sophisticatedbackpacks-1.20.1-3.26.20.2248.jar",
+            "MD5": "b0ea6656f45c84b365f05fd59419657d"
+          }
+        },
+        {
+          "id": "net.p3pp3rf1y:sophisticatedcore:1.5.33.2475@jar",
+          "name": "Sophisticated Core",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1783673,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/sophisticatedcore-1.20.1-1.5.33.2475.jar",
+            "MD5": "60ca870b72b00b63b20d4a0cadd75386"
+          }
+        },
+        {
+          "id": "com.sonicether.soundphysics:sound_physics_remastered:1.20.1-1.5.1@jar",
+          "name": "Sound Physics Remastered",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 206984,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+            "MD5": "d70031b5058fb81d2670a4039440b00f"
+          }
+        },
+        {
+          "id": "com.tom.storagemod:toms_storage:1.7.1@jar",
+          "name": "Tom's Simple Storage Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 520148,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/toms_storage-1.20-1.7.1.jar",
+            "MD5": "9fac0628fc9767b1bc50dbae38851e11"
+          }
+        },
+        {
+          "id": "de.maxhenkel.voicechat:voicechat:1.20.1-2.6.22@jar",
+          "name": "Simple Voice Chat",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4923439,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/voicechat-forge-1.20.1-2.6.22.jar",
+            "MD5": "4e513ad55bf64e5ea4716544d51f1fde"
+          }
+        },
+        {
+          "id": "net.blay09.mods:waystones:14.1.21@jar",
+          "name": "Waystones",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 536782,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/waystones-forge-1.20.1-14.1.21.jar",
+            "MD5": "d61d808c97ffd5a48c8b58969219b557"
+          }
+        },
+        {
+          "id": "xaero.minimap:xaerominimap:26.6.0@jar",
+          "name": "Xaero's Minimap",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2196194,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/xaerominimap-forge-1.20.1-26.6.0.jar",
+            "MD5": "90ad4deb039c88524e63d9a6f361c37d"
+          }
+        },
+        {
+          "id": "xaero.map:xaeroworldmap:1.47.0@jar",
+          "name": "Xaero's World Map",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1429424,
+            "url": "https://raw.githubusercontent.com/Mito45/hsmp-distro/servers/hsmp-1.20.1/forgemods/required/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+            "MD5": "68adfbd2bb723adddf2b71ba8e15e51f"
+          }
+        }
+      ]
+    }
+  ]
+}
